@@ -134,29 +134,47 @@ main section.packages {
   background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
 }
 main section.started {
-  padding: 4.375rem 0;
+  padding: 4.375rem 1.5rem;
 }
 main section.started .started-ctr {
+  position: relative;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   flex-direction: row;
   gap: 0rem;
+  width: 100%;
 }
 main section.started .started-ctr .text {
   padding: 6rem 3.125rem;
-  background-color: #042449;
+  text-align: left;
+}
+main section.started .started-ctr .text h3 {
+  color: white;
 }
 main section.started .started-ctr .started-img-ctr {
-  background-color: red;
+  position: absolute;
+  background-color: #042449;
   display: flex;
   align-items: center;
   justify-content: flex-end;
   flex-direction: row;
   gap: 0rem;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  inset: 0;
+  border-radius: 2rem;
 }
 main section.started .started-ctr .started-img-ctr img {
   height: 100%;
+  border-top-right-radius: 2rem;
+  border-bottom-right-radius: 2rem;
+  border-top-left-radius: 2rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: left center;
+     object-position: left center;
 }
 
 .community-ctr {
@@ -192,6 +210,22 @@ main section.started .started-ctr .started-img-ctr img {
 .community-ctr .text div a {
   text-decoration: none;
 }
+.community-ctr .text div .more-about-flutter {
+  color: black;
+  font-family: google m;
+  padding: 0 1.5rem;
+  margin-bottom: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0.6rem;
+}
+.community-ctr .text div .more-about-flutter svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
 .community-ctr .text div .btn {
   padding: 0.5rem 2rem;
   color: #4a92da;
@@ -203,29 +237,6 @@ main section.started .started-ctr .started-img-ctr img {
 .community-ctr .text div .btn:hover {
   background-color: #4a92da;
   color: white;
-}
-.community-ctr .text div .btn-blue {
-  font-family: google m;
-  padding: 0.7rem 2rem;
-  color: white;
-  background-color: #4a92da;
-  border-radius: 50rem;
-}
-.community-ctr .text div .more-about-flutter {
-  color: black;
-  font-family: google m;
-  padding: 0 1.5rem;
-  margin-bottom: 0.875rem;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: row;
-  gap: 0.6rem;
-}
-.community-ctr .text div .more-about-flutter svg {
-  width: 1.5rem;
-  height: 1.5rem;
 }
 .community-ctr img {
   width: 100%;
@@ -264,6 +275,22 @@ main section.started .started-ctr .started-img-ctr img {
 .events-ctr .text div a {
   text-decoration: none;
 }
+.events-ctr .text div .more-about-flutter {
+  color: black;
+  font-family: google m;
+  padding: 0 1.5rem;
+  margin-bottom: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0.6rem;
+}
+.events-ctr .text div .more-about-flutter svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
 .events-ctr .text div .btn {
   padding: 0.5rem 2rem;
   color: #4a92da;
@@ -275,13 +302,6 @@ main section.started .started-ctr .started-img-ctr img {
 .events-ctr .text div .btn:hover {
   background-color: #4a92da;
   color: white;
-}
-.events-ctr .text div .btn-blue {
-  font-family: google m;
-  padding: 0.7rem 2rem;
-  color: white;
-  background-color: #4a92da;
-  border-radius: 50rem;
 }
 .events-ctr img {
   width: 100%;
@@ -320,17 +340,21 @@ main section.started .started-ctr .started-img-ctr img {
 .consultants-ctr .text div a {
   text-decoration: none;
 }
-.consultants-ctr .text div .btn {
-  padding: 0.5rem 2rem;
-  color: #4a92da;
-  border: 1.7px solid #4a92da;
-  border-radius: 50rem;
-  transition: all 0.4s ease;
+.consultants-ctr .text div .more-about-flutter {
+  color: black;
   font-family: google m;
+  padding: 0 1.5rem;
+  margin-bottom: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0.6rem;
 }
-.consultants-ctr .text div .btn:hover {
-  background-color: #4a92da;
-  color: white;
+.consultants-ctr .text div .more-about-flutter svg {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 .consultants-ctr .text div .btn-blue {
   font-family: google m;
@@ -376,17 +400,21 @@ main section.started .started-ctr .started-img-ctr img {
 .packages-ctr .text div a {
   text-decoration: none;
 }
-.packages-ctr .text div .btn {
-  padding: 0.5rem 2rem;
-  color: #4a92da;
-  border: 1.7px solid #4a92da;
-  border-radius: 50rem;
-  transition: all 0.4s ease;
+.packages-ctr .text div .more-about-flutter {
+  color: black;
   font-family: google m;
+  padding: 0 1.5rem;
+  margin-bottom: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0.6rem;
 }
-.packages-ctr .text div .btn:hover {
-  background-color: #4a92da;
-  color: white;
+.packages-ctr .text div .more-about-flutter svg {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 .packages-ctr .text div .btn-blue {
   font-family: google m;
@@ -396,6 +424,80 @@ main section.started .started-ctr .started-img-ctr img {
   border-radius: 50rem;
 }
 .packages-ctr img {
+  width: 100%;
+}
+
+.started-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 1.5rem;
+}
+.started-ctr .text h4 {
+  color: #4a4a4a;
+  padding: 0 0 1.25rem;
+  font-size: 1.125rem;
+}
+.started-ctr .text h3 {
+  font-size: 2.875rem;
+  padding: 0 0 2rem;
+  font-family: google b;
+}
+.started-ctr .text p {
+  color: white;
+  padding: 0 0 1.5rem;
+  font-size: 1.125rem;
+  font-family: var(--robotoFont);
+}
+.started-ctr .text div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.started-ctr .text div a {
+  text-decoration: none;
+}
+.started-ctr .text div .more-about-flutter {
+  color: white;
+  font-family: google m;
+  padding: 0 1.5rem;
+  margin-bottom: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0.6rem;
+}
+.started-ctr .text div .more-about-flutter svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.started-ctr .text div .btn {
+  padding: 0.5rem 2rem;
+  color: #4a92da;
+  border: 1.7px solid #4a92da;
+  border-radius: 50rem;
+  transition: all 0.4s ease;
+  font-family: google m;
+}
+.started-ctr .text div .btn:hover {
+  background-color: #4a92da;
+  color: white;
+}
+.started-ctr .text div .install-btn {
+  font-family: google m;
+  padding: 0.6rem 1.6rem;
+  background-color: white;
+  color: #4a92da;
+  border: 1.7px solid black;
+  border-radius: 50rem;
+  font-size: 0.875rem;
+}
+.started-ctr img {
   width: 100%;
 }
 
@@ -409,6 +511,12 @@ main section.started .started-ctr .started-img-ctr img {
   }
   .community-ctr .text div .more-about-flutter {
     margin-bottom: 0;
+  }
+}
+@media (min-width: 595px) {
+  main section.started .started-ctr .started-img-ctr img {
+    width: auto;
+    border-top-left-radius: 0;
   }
 }
 @media (min-width: 768px) {
@@ -526,6 +634,34 @@ main section.started .started-ctr .started-img-ctr img {
   .packages-ctr img {
     width: 40%;
   }
+  .started-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0rem;
+  }
+  .started-ctr .text {
+    width: 60%;
+    padding: 0 8.75rem 0 3.125rem;
+  }
+  .started-ctr .text h4,
+  .started-ctr .text p {
+    font-size: 1.25rem;
+  }
+  .started-ctr .text h3 {
+    font-size: 3.75rem;
+  }
+  .started-ctr .text div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+  .started-ctr img {
+    width: 40%;
+  }
   h1 {
     font-size: 4.37rem;
     text-align: left;
@@ -558,6 +694,28 @@ main section.started .started-ctr .started-img-ctr img {
     justify-content: center;
     flex-direction: row;
     gap: 2rem;
+  }
+  main section.started .started-ctr .text {
+    padding: 4.375rem;
+  }
+  main section.started .started-ctr .text h3 {
+    margin-bottom: 0.5rem;
+  }
+  main section.started .started-ctr .text p {
+    color: white;
+  }
+  main section.started .started-ctr .text div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 0rem;
+  }
+  main section.started .started-ctr .text div .more-about-flutter {
+    margin: 0;
+  }
+  main section.started .started-ctr .started-img-ctr img {
+    border-top-left-radius: 0;
   }
 }
 @media (min-width: 1157px) {
