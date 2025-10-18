@@ -1,0 +1,574 @@
+@import url("https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+@font-face {
+  font-family: google l;
+  src: url(./fonts/ProductSans-Light.woff);
+}
+@font-face {
+  font-family: google r;
+  src: url(./fonts/ProductSans-Regular.woff);
+}
+@font-face {
+  font-family: google m;
+  src: url(./fonts/ProductSans-Medium.woff);
+}
+@font-face {
+  font-family: google b;
+  src: url(./fonts/ProductSans-Bold.woff);
+}
+:root {
+  --robotoFont: "Roboto", sans-serif;
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: google r;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0rem;
+}
+
+.ctr {
+  max-width: 1290px;
+  margin: 0 1.5rem;
+}
+
+h1,
+h3 {
+  font-size: 2.875rem;
+}
+
+main {
+  width: 100%;
+}
+main section.hero {
+  background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
+  padding: 4.4rem 0;
+  width: 100%;
+}
+main section.hero .ctr .h1-img-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 4.5rem;
+}
+main section.hero .ctr .h1-img-ctr .hero-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0rem;
+  text-align: center;
+}
+main section.hero .ctr .h1-img-ctr .hero-heading h1 {
+  font-weight: 900;
+  line-height: 1.1;
+  font-family: google b;
+  text-wrap: stable;
+}
+main section.hero .ctr .h1-img-ctr .hero-img-ctr {
+  width: 100%;
+}
+main section.hero .ctr .h1-img-ctr .hero-img-ctr img {
+  width: 100%;
+  height: 100%;
+}
+main section.hero .ctr h2 {
+  text-wrap: stable;
+  margin: 7rem 0 2.5rem;
+  font-size: 2.125rem;
+  text-align: center;
+  font-family: google l;
+  font-weight: 600;
+}
+main section.features {
+  padding: 4.37rem 0;
+}
+main section.features .feature-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4.375rem;
+}
+main section.features .feature-ctr .feature {
+  border-top: 0.3rem solid #e8eaed;
+  padding: 1.5rem 3.125rem 0 0;
+}
+main section.features .feature-ctr .feature h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+main section.features .feature-ctr .feature p {
+  font-size: 1.125rem;
+  margin-bottom: 4.37rem;
+  opacity: 0.7;
+  font-family: var(--robotoFont);
+}
+main section.features .feature-ctr .feature img {
+  width: 100%;
+}
+main section.community,
+main section.consultants,
+main section.events,
+main section.packages {
+  padding: 3.125rem 0;
+}
+main section.consultants {
+  background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
+}
+main section.packages {
+  background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
+}
+main section.started {
+  padding: 4.375rem 0;
+}
+main section.started .started-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0rem;
+}
+main section.started .started-ctr .text {
+  padding: 6rem 3.125rem;
+  background-color: #042449;
+}
+main section.started .started-ctr .started-img-ctr {
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: row;
+  gap: 0rem;
+}
+main section.started .started-ctr .started-img-ctr img {
+  height: 100%;
+}
+
+.community-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 1.5rem;
+}
+.community-ctr .text h4 {
+  color: #4a4a4a;
+  padding: 0 0 1.25rem;
+  font-size: 1.125rem;
+}
+.community-ctr .text h3 {
+  font-size: 2.875rem;
+  padding: 0 0 2rem;
+  font-family: google b;
+}
+.community-ctr .text p {
+  color: #4a4a4a;
+  padding: 0 0 1.5rem;
+  font-size: 1.125rem;
+  font-family: var(--robotoFont);
+}
+.community-ctr .text div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.community-ctr .text div a {
+  text-decoration: none;
+}
+.community-ctr .text div .btn {
+  padding: 0.5rem 2rem;
+  color: #4a92da;
+  border: 1.7px solid #4a92da;
+  border-radius: 50rem;
+  transition: all 0.4s ease;
+  font-family: google m;
+}
+.community-ctr .text div .btn:hover {
+  background-color: #4a92da;
+  color: white;
+}
+.community-ctr .text div .btn-blue {
+  font-family: google m;
+  padding: 0.7rem 2rem;
+  color: white;
+  background-color: #4a92da;
+  border-radius: 50rem;
+}
+.community-ctr .text div .more-about-flutter {
+  color: black;
+  font-family: google m;
+  padding: 0 1.5rem;
+  margin-bottom: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 0.6rem;
+}
+.community-ctr .text div .more-about-flutter svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.community-ctr img {
+  width: 100%;
+}
+
+.events-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 1.5rem;
+}
+.events-ctr .text h4 {
+  color: #4a4a4a;
+  padding: 0 0 1.25rem;
+  font-size: 1.125rem;
+}
+.events-ctr .text h3 {
+  font-size: 2.875rem;
+  padding: 0 0 2rem;
+  font-family: google b;
+}
+.events-ctr .text p {
+  color: #4a4a4a;
+  padding: 0 0 1.5rem;
+  font-size: 1.125rem;
+  font-family: var(--robotoFont);
+}
+.events-ctr .text div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.events-ctr .text div a {
+  text-decoration: none;
+}
+.events-ctr .text div .btn {
+  padding: 0.5rem 2rem;
+  color: #4a92da;
+  border: 1.7px solid #4a92da;
+  border-radius: 50rem;
+  transition: all 0.4s ease;
+  font-family: google m;
+}
+.events-ctr .text div .btn:hover {
+  background-color: #4a92da;
+  color: white;
+}
+.events-ctr .text div .btn-blue {
+  font-family: google m;
+  padding: 0.7rem 2rem;
+  color: white;
+  background-color: #4a92da;
+  border-radius: 50rem;
+}
+.events-ctr img {
+  width: 100%;
+}
+
+.consultants-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 1.5rem;
+}
+.consultants-ctr .text h4 {
+  color: #4a4a4a;
+  padding: 0 0 1.25rem;
+  font-size: 1.125rem;
+}
+.consultants-ctr .text h3 {
+  font-size: 2.875rem;
+  padding: 0 0 2rem;
+  font-family: google b;
+}
+.consultants-ctr .text p {
+  color: #4a4a4a;
+  padding: 0 0 1.5rem;
+  font-size: 1.125rem;
+  font-family: var(--robotoFont);
+}
+.consultants-ctr .text div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.consultants-ctr .text div a {
+  text-decoration: none;
+}
+.consultants-ctr .text div .btn {
+  padding: 0.5rem 2rem;
+  color: #4a92da;
+  border: 1.7px solid #4a92da;
+  border-radius: 50rem;
+  transition: all 0.4s ease;
+  font-family: google m;
+}
+.consultants-ctr .text div .btn:hover {
+  background-color: #4a92da;
+  color: white;
+}
+.consultants-ctr .text div .btn-blue {
+  font-family: google m;
+  padding: 0.7rem 2rem;
+  color: white;
+  background-color: #4a92da;
+  border-radius: 50rem;
+}
+.consultants-ctr img {
+  width: 100%;
+}
+
+.packages-ctr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 1.5rem;
+}
+.packages-ctr .text h4 {
+  color: #4a4a4a;
+  padding: 0 0 1.25rem;
+  font-size: 1.125rem;
+}
+.packages-ctr .text h3 {
+  font-size: 2.875rem;
+  padding: 0 0 2rem;
+  font-family: google b;
+}
+.packages-ctr .text p {
+  color: #4a4a4a;
+  padding: 0 0 1.5rem;
+  font-size: 1.125rem;
+  font-family: var(--robotoFont);
+}
+.packages-ctr .text div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+.packages-ctr .text div a {
+  text-decoration: none;
+}
+.packages-ctr .text div .btn {
+  padding: 0.5rem 2rem;
+  color: #4a92da;
+  border: 1.7px solid #4a92da;
+  border-radius: 50rem;
+  transition: all 0.4s ease;
+  font-family: google m;
+}
+.packages-ctr .text div .btn:hover {
+  background-color: #4a92da;
+  color: white;
+}
+.packages-ctr .text div .btn-blue {
+  font-family: google m;
+  padding: 0.7rem 2rem;
+  color: white;
+  background-color: #4a92da;
+  border-radius: 50rem;
+}
+.packages-ctr img {
+  width: 100%;
+}
+
+@media (min-width: 495px) {
+  .community-ctr .text div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 0.7rem;
+  }
+  .community-ctr .text div .more-about-flutter {
+    margin-bottom: 0;
+  }
+}
+@media (min-width: 768px) {
+  .ctr {
+    margin: 0 3rem;
+  }
+  h1 {
+    margin: 0 5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .community-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0rem;
+  }
+  .community-ctr .text {
+    width: 60%;
+    padding: 0 8.75rem 0 3.125rem;
+  }
+  .community-ctr .text h4,
+  .community-ctr .text p {
+    font-size: 1.25rem;
+  }
+  .community-ctr .text h3 {
+    font-size: 3.75rem;
+  }
+  .community-ctr .text div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+  .community-ctr .text div .more-about-flutter {
+    margin-bottom: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0.6rem;
+  }
+  .community-ctr img {
+    width: 40%;
+  }
+  .events-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0rem;
+  }
+  .events-ctr .text {
+    width: 60%;
+    padding: 0 8.75rem 0 3.125rem;
+  }
+  .events-ctr .text h4,
+  .events-ctr .text p {
+    font-size: 1.25rem;
+  }
+  .events-ctr .text h3 {
+    font-size: 3.75rem;
+  }
+  .events-ctr .text div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+  .events-ctr img {
+    width: 40%;
+  }
+  .consultants-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row-reverse;
+    gap: 0rem;
+  }
+  .consultants-ctr .text {
+    width: 60%;
+    padding: 0 3.125rem 0 8.75rem;
+  }
+  .consultants-ctr .text h4,
+  .consultants-ctr .text p {
+    font-size: 1.25rem;
+  }
+  .consultants-ctr .text h3 {
+    font-size: 3.75rem;
+  }
+  .consultants-ctr img {
+    width: 40%;
+  }
+  .packages-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row-reverse;
+    gap: 0rem;
+  }
+  .packages-ctr .text {
+    width: 60%;
+    padding: 0 3.125rem 0 8.75rem;
+  }
+  .packages-ctr .text h4,
+  .packages-ctr .text p {
+    font-size: 1.25rem;
+  }
+  .packages-ctr .text h3 {
+    font-size: 3.75rem;
+  }
+  .packages-ctr img {
+    width: 40%;
+  }
+  h1 {
+    font-size: 4.37rem;
+    text-align: left;
+  }
+  main section.hero .ctr .h1-img-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0rem;
+  }
+  main section.hero .ctr .h1-img-ctr .hero-heading,
+  main section.hero .ctr .h1-img-ctr .hero-img-ctr {
+    width: 50%;
+  }
+  main section.hero .ctr h2 {
+    font-size: 2.25rem;
+    margin: 7rem clamp(1rem, 10vw, 7.96rem) 2.5rem;
+  }
+  main section.features {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 0rem;
+  }
+  main section.features .feature-ctr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 2rem;
+  }
+}
+@media (min-width: 1157px) {
+  .community-ctr .text div {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 0.7rem;
+  }
+  .community-ctr .text div .more-about-flutter {
+    margin-bottom: 0;
+  }
+}/*# sourceMappingURL=style.css.map */

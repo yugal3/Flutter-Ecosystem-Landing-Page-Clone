@@ -1,0 +1,386 @@
+@import url("https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+
+@font-face {
+  font-family: google l;
+  src: url(./fonts/ProductSans-Light.woff);
+}
+
+@font-face {
+  font-family: google r;
+  src: url(./fonts/ProductSans-Regular.woff);
+}
+
+@font-face {
+  font-family: google m;
+  src: url(./fonts/ProductSans-Medium.woff);
+}
+
+@font-face {
+  font-family: google b;
+  src: url(./fonts/ProductSans-Bold.woff);
+}
+
+:root {
+  --robotoFont: "Roboto", sans-serif;
+}
+
+$ctrSame: ("community-ctr", "events-ctr", "consultants-ctr", "packages-ctr");
+
+@mixin flexbox($gap: 0rem, $ai: center, $jc: center, $fd: row) {
+  display: flex;
+  align-items: $ai;
+  justify-content: $jc;
+  flex-direction: $fd;
+  gap: $gap;
+}
+
+@mixin ctrBase($ctrName) {
+  .text {
+    h4 {
+      color: #4a4a4a;
+      padding: 0 0 1.25rem;
+      font-size: 1.125rem;
+    }
+
+    h3 {
+      font-size: 2.875rem;
+      padding: 0 0 2rem;
+      font-family: google b;
+      // text-wrap: stable;
+    }
+
+    p {
+      color: #4a4a4a;
+      padding: 0 0 1.5rem;
+      font-size: 1.125rem;
+      font-family: var(--robotoFont);
+    }
+
+    div {
+      @include flexbox($fd: column, $ai: flex-start, $gap: 0.875rem);
+
+      a {
+        text-decoration: none;
+      }
+
+      .btn {
+        padding: 0.5rem 2rem;
+        color: #4a92da;
+        border: 1.7px solid #4a92da;
+        border-radius: 50rem;
+        transition: all 0.4s ease;
+        font-family: google m;
+
+        &:hover {
+          background-color: #4a92da;
+          color: white;
+        }
+      }
+
+      .btn-blue {
+        font-family: google m;
+        padding: 0.7rem 2rem;
+        color: white;
+        background-color: #4a92da;
+        border-radius: 50rem;
+      }
+
+      @if $ctrName == community-ctr {
+        .more-about-flutter {
+          color: black;
+          font-family: google m;
+          padding: 0 1.5rem;
+          margin-bottom: 0.875rem;
+          font-weight: 600;
+          @include flexbox($fd: row, $gap: 0.6rem);
+
+          svg {
+            width: 1.5rem;
+            height: 1.5rem;
+          }
+        }
+      }
+    }
+  }
+
+  img {
+    width: 100%;
+  }
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: google r;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+section {
+  @include flexbox($fd: column);
+}
+
+.ctr {
+  max-width: 1290px;
+  // @include flexbox($fd: column);
+  margin: 0 1.5rem;
+}
+
+h1,
+h3 {
+  font-size: 2.875rem;
+}
+
+main {
+  width: 100%;
+
+  section.hero {
+    background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
+    padding: 4.4rem 0;
+    width: 100%;
+
+    .ctr {
+      // @include flexbox($fd: column);
+      // margin: 0 1.5rem;
+
+      .h1-img-ctr {
+        @include flexbox($fd: column-reverse, $gap: 4.5rem);
+
+        .hero-heading {
+          @include flexbox();
+          text-align: center;
+
+          h1 {
+            font-weight: 900;
+            line-height: 1.1;
+            font-family: google b;
+            text-wrap: stable;
+          }
+        }
+
+        .hero-img-ctr {
+          width: 100%;
+
+          img {
+            width: 100%;
+            height: 100%;
+          }
+        }
+      }
+
+      h2 {
+        text-wrap: stable;
+        margin: 7rem 0 2.5rem;
+        font-size: 2.125rem;
+        text-align: center;
+        font-family: google l;
+        font-weight: 600;
+      }
+    }
+  }
+
+  section.features {
+    padding: 4.37rem 0;
+
+    .feature-ctr {
+      @include flexbox($fd: column, $gap: 4.375rem);
+
+      .feature {
+        border-top: 0.3rem solid #e8eaed;
+        padding: 1.5rem 3.125rem 0 0;
+
+        h3 {
+          font-size: 1.5rem;
+          margin-bottom: 1.5rem;
+        }
+
+        p {
+          font-size: 1.125rem;
+          margin-bottom: 4.37rem;
+          opacity: 0.7;
+          font-family: var(--robotoFont);
+        }
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  section.community,
+  section.consultants,
+  section.events,
+  section.packages {
+    padding: 3.125rem 0;
+  }
+
+  section.consultants {
+    background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
+  }
+
+  section.packages {
+    background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
+  }
+
+  section.started {
+    padding: 4.375rem 0;
+
+    .started-ctr {
+      @include flexbox($fd: row);
+      
+      .text {
+        padding: 6rem 3.125rem;
+        background-color: #042449;
+      }
+      
+      .started-img-ctr {
+        // background-color: #042449;
+        background-color: red;
+        @include flexbox($fd: row, $jc: flex-end);
+
+        img {
+          height: 100%;
+        }
+      }
+    }
+  }
+}
+
+@each $val in $ctrSame {
+  .#{$val} {
+    @include flexbox($fd: column-reverse, $gap: 1.5rem);
+    @include ctrBase($val);
+  }
+}
+
+@media (min-width: 495px) {
+  .community-ctr {
+    .text {
+      div {
+        @include flexbox($fd: row, $gap: 0.7rem, $jc: flex-start);
+        .more-about-flutter {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .ctr {
+    margin: 0 3rem;
+  }
+
+  h1 {
+    margin: 0 5rem;
+  }
+}
+
+$rowCtr: ("community-ctr", "events-ctr");
+$reRowCtr: ("consultants-ctr", "packages-ctr");
+
+@media (min-width: 1024px) {
+  @each $val in $ctrSame {
+    .#{$val} {
+      @if index($rowCtr, $val) {
+        @include flexbox($fd: row);
+        .text {
+          width: 60%;
+          padding: 0 8.75rem 0 3.125rem;
+
+          h4,
+          p {
+            font-size: 1.25rem;
+          }
+
+          h3 {
+            font-size: 3.75rem;
+          }
+
+          div {
+            @include flexbox($fd: column, $ai: flex-start, $gap: 0.875rem);
+
+            @if $val == "community-ctr" {
+              .more-about-flutter {
+                margin-bottom: 0.875rem;
+                @include flexbox($fd: row, $gap: 0.6rem);
+              }
+            }
+          }
+        }
+        img {
+          width: 40%;
+        }
+      } @else if index($list: $reRowCtr, $value: $val) {
+        @include flexbox($fd: row-reverse);
+        .text {
+          width: 60%;
+          // padding: 0 8.75rem 0 3.125rem;
+          padding: 0 3.125rem 0 8.75rem;
+
+          h4,
+          p {
+            font-size: 1.25rem;
+          }
+
+          h3 {
+            font-size: 3.75rem;
+          }
+        }
+        img {
+          width: 40%;
+        }
+      }
+    }
+  }
+
+  h1 {
+    font-size: 4.37rem;
+    text-align: left;
+  }
+
+  main {
+    section.hero {
+      .ctr {
+        .h1-img-ctr {
+          @include flexbox($fd: row);
+          .hero-heading,
+          .hero-img-ctr {
+            width: 50%;
+          }
+        }
+
+        h2 {
+          font-size: 2.25rem;
+          margin: 7rem clamp(1rem, 10vw, 7.96rem) 2.5rem;
+        }
+      }
+    }
+
+    section.features {
+      @include flexbox();
+
+      .feature-ctr {
+        @include flexbox($fd: row, $gap: 2rem);
+      }
+    }
+  }
+}
+
+@media (min-width: 1157px) {
+  .community-ctr {
+    .text {
+      div {
+        @include flexbox($fd: row, $gap: 0.7rem, $jc: flex-start);
+        .more-about-flutter {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
